@@ -1,5 +1,6 @@
 #include <iostream>
 #include "menu.h"
+#include "heures.h"
 // [includes]
 int main()
 {
@@ -20,6 +21,9 @@ int main()
     switch (choix)
         {
         // [conversions]
+        case 2:
+            std::cout << valeur << " min = " << minutes_vers_heures(valeur) << " h\n";
+            break;
         default:
             std::cout << "Conversion pas encore disponible\n";
         }

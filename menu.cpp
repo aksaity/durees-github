@@ -7,6 +7,7 @@ int menu()
     std::cout << "\n=== Calculs de durées ===\n";
 
     // [menu]
+    std::cout << "3. Heures -> Jours\n";
     std::cout << "0. Quitter\n";
     std::cout << "Votre choix : ";
 

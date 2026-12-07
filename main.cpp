@@ -18,7 +18,14 @@ int main()
     double valeur;
     std::cout << "Durée : ";
     if (!(std::cin >> valeur))
-        break;
+    {
+        if (std::cin.eof())
+            break; // fin de la saisie : on quitte
+        std::cin.clear(); // on efface l'état d'erreur
+        std::cin.ignore(10000, '\n'); // on jette la ligne erronée
+        std::cout << "Saisie invalide\n";
+        continue;
+    }
 
     switch (choix)
         {

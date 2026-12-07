@@ -8,6 +8,7 @@ int menu()
 
     // [menu]
     std::cout << "1. Secondes -> Minutes\n";
+    std::cout << "2. Minutes -> Heures\n";
     std::cout << "0. Quitter\n";
     std::cout << "Votre choix : ";
 

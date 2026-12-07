@@ -1,6 +1,7 @@
 #include <iostream>
 #include "menu.h"
 #include "heures.h"
+#include "minutes.h"
 // [includes]
 int main()
 {
@@ -21,6 +22,9 @@ int main()
     switch (choix)
         {
         // [conversions]
+        case 1:
+            std::cout << valeur << " s = " << secondes_vers_minutes(valeur) << " min\n";
+            break;
         case 2:
             std::cout << valeur << " min = " << minutes_vers_heures(valeur) << " h\n";
             break;
